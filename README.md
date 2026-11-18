@@ -15,6 +15,10 @@ Chien-Hsin Chu, Guan-Zhu Pan, Ching-Yen Tsai, Chen-Hsin Albert Yu, Hsin-Nan Lin,
 *The EMBO Journal* 44(21): 5965-5992, 2025.
 DOI: [10.1038/s44318-025-00560-8](https://doi.org/10.1038/s44318-025-00560-8). Europe PMC: [PMC12583701](https://europepmc.org/article/PMC/PMC12583701).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in `44318_2025_560_MOESM9_ESM.xlsx`, sheet `NC ratio_IPZ_Importin-B2`. The article's supplementary-information list captions this file "Figure 1H Source Data". The sheet has three groups (`Con_DIV4`, `Con_DIV7`, `IPZ_DIV7`) of four rows each (`N1`-`N4`, one cell per column), with an `AVERAGE` of each row in column B. `PMC12583701-paxillin-nc-ratio.csv` holds all 263 numeric cells with their sheet addresses; `row-means.csv` holds the 12 stored row averages.
@@ -222,7 +226,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported in part by a grant from the National Science and Technology Council of Taiwan (113-2311-B-001-011-), and Academia Sinica Grand Challenge Program Seed Grant (AS-GCS-112-L02)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
